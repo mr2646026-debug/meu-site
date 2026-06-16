@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Design Studio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f172a;
+color:white;
+}
+
+header{
+padding:20px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+position:fixed;
+width:100%;
+background:rgba(15,23,42,.95);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+.logo{
+font-size:1.8rem;
+font-weight:700;
+color:#38bdf8;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:25px;
+transition:.3s;
+}
+
+nav a:hover{
+color:#38bdf8;
+}
+
+.hero{
+height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:0 10%;
+background:linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+.hero h1{
+font-size:4rem;
+margin-bottom:20px;
+}
+
+.hero span{
+color:#38bdf8;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+font-size:1.1rem;
+opacity:.9;
+}
+
+.btn{
+display:inline-block;
+margin-top:30px;
+padding:15px 35px;
+background:#38bdf8;
+color:#0f172a;
+text-decoration:none;
+font-weight:600;
+border-radius:30px;
+}
+
+section{
+padding:100px 8%;
+}
+
+.titulo{
+text-align:center;
+margin-bottom:50px;
+font-size:2.5rem;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:#1e293b;
+padding:30px;
+border-radius:20px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.portfolio{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:20px;
+}
+
+.portfolio img{
+width:100%;
+border-radius:15px;
+}
+
+footer{
+text-align:center;
+padding:30px;
+background:#020617;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:2.5rem;
+}
+}
+</style>
+</head>
+<body>
+
+<header>
+<div class="logo">Design Studio</div>
+
+<nav>
+<a href="#servicos">Serviços</a>
+<a href="#portfolio">Portfólio</a>
+<a href="#contato">Contato</a>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Criamos <span>Designs Incríveis</span></h1>
+<p>
+Identidade visual, sites modernos, branding e experiências digitais para destacar sua marca.
+</p>
+<a href="#contato" class="btn">Solicitar Orçamento</a>
+</div>
+</section>
+
+<section id="servicos">
+<h2 class="titulo">Nossos Serviços</h2>
+
+<div class="cards">
+<div class="card">
+<h3>Web Design</h3>
+<p>Sites modernos, rápidos e responsivos.</p>
+</div>
+
+<div class="card">
+<h3>Branding</h3>
+<p>Criação de marca e identidade visual completa.</p>
+</div>
+
+<div class="card">
+<h3>UI/UX Design</h3>
+<p>Interfaces intuitivas e experiências memoráveis.</p>
+</div>
+</div>
+</section>
+
+<section id="portfolio">
+<h2 class="titulo">Portfólio</h2>
+
+<div class="portfolio">
+<img src="https://picsum.photos/500/350?1">
+<img src="https://picsum.photos/500/350?2">
+<img src="https://picsum.photos/500/350?3">
+</div>
+</section>
+
+<section id="contato">
+<h2 class="titulo">Contato</h2>
+
+<div style="max-width:600px;margin:auto;">
+<form>
+<input type="text" placeholder="Seu nome" style="width:100%;padding:15px;margin-bottom:15px;border:none;border-radius:10px;">
+<input type="email" placeholder="Seu email" style="width:100%;padding:15px;margin-bottom:15px;border:none;border-radius:10px;">
+<textarea placeholder="Sua mensagem" rows="5" style="width:100%;padding:15px;border:none;border-radius:10px;"></textarea>
+
+<button class="btn" type="submit">Enviar</button>
+</form>
+</div>
+</section>
+
+<footer>
+<p>© 2026 Design Studio. Todos os direitos reservados.</p>
+</footer>
+
+</body>
+</html>
